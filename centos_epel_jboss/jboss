@@ -1,0 +1,4 @@
+#!/bin/bash
+
+echo "ARRANCANDO JBOSS..."
+/usr/local/jboss/bin/run.sh -b 0.0.0.0 > /var/log/jboss/jboss.log 2>&1
